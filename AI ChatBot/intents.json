@@ -1,0 +1,31 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning"],
+      "responses": [
+        "Hello!",
+        "Hi there!",
+        "Hey! How can I help you?"
+      ]
+    },
+
+    {
+      "tag": "howareyou",
+      "patterns": ["how are you", "are you fine"],
+      "responses": [
+        "I'm fine! Thanks for asking.",
+        "Doing great!"
+      ]
+    },
+
+    {
+      "tag": "bye",
+      "patterns": ["bye", "goodbye", "see you"],
+      "responses": [
+        "Goodbye!",
+        "See you later!"
+      ]
+    }
+  ]
+}
